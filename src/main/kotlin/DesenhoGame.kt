@@ -44,16 +44,15 @@ fun Canvas.draw(game: Game) {
     if (shipShot != null) {
         draw(shipShot, WHITE)
     }
-/*
+
     if (game.over) {
         drawText(
-            "GAME OVER",
             width / 2 - 70,
             height / 2,
-            WHITE,
+            "GAME OVER",
+            RED,
             24
         )
     }
 
- */
 }

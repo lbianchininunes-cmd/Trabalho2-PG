@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="game.GameTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-16T22:34:24.684Z" hostname="LARISSANUNES02" time="0.114">
+  <properties/>
+  <testcase name="updateGame incrementa o contador de frames()" classname="game.GameTest" time="0.062"/>
+  <testcase name="moveShip centra a nave na posicao do rato()" classname="game.GameTest" time="0.002"/>
+  <testcase name="hits mantem-se a zero quando nao ha colisao()" classname="game.GameTest" time="0.002"/>
+  <testcase name="shipShot desaparece quando sai pelo topo do ecra()" classname="game.GameTest" time="0.008"/>
+  <testcase name="createGame inicia com valores padrao corretos()" classname="game.GameTest" time="0.006"/>
+  <testcase name="jogo termina quando um alienShot atinge a nave()" classname="game.GameTest" time="0.004"/>
+  <testcase name="moveShip nao ultrapassa o limite esquerdo da area()" classname="game.GameTest" time="0.003"/>
+  <testcase name="moveShip nao ultrapassa o limite direito da area()" classname="game.GameTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
