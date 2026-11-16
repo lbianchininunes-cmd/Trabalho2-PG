@@ -1,5 +1,7 @@
 package game
 
+// Posição vertical da nave.
+const val SHIP_Y = 450
 // Representa a nave espacial e as suas dimensões.
 
 data class SpaceShip(
