@@ -7,7 +7,10 @@ data class Game(
     val ship: SpaceShip,
     val shipShot: Shot?,
     val over: Boolean,
+    val win: Boolean,
     val frames: Int,
+    val Points: Int,
+    val ListaAliens: List<Alien>
 )
 
 // Cria o estado inicial do jogo
@@ -25,6 +28,10 @@ fun createGame(): Game {
         ship = ship,
         shipShot = null,
         over = false,
+        win = false,
         frames = 0,
+        Points = 0,
+        ListaAliens = buildList {add(Alien(56, 50,10,10,
+            TypeAlien.ALIEN_YELLOW,0))}
     )
 }

@@ -11,11 +11,8 @@ data class SpaceShip(
 
 // Dimensões da nave.
 const val SHIP_WIDTH = 50
-const val SHIP_HEIGHT = 10
+const val SHIP_HEIGHT = 30
 
-// Dimensões do retângulo amarelo.
-const val DETAIL_WIDTH = 4
-const val DETAIL_HEIGHT = 5
 
 // Move a nave para a posição do rato.
 fun moveShip(ship: SpaceShip, mouseX: Int, area: Area): SpaceShip {

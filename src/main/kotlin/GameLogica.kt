@@ -15,7 +15,7 @@ fun fireShip(game: Game): Game {
     if (game.shipShot != null) return game
 
     val shotX = game.ship.x + (SHIP_WIDTH - SHOT_WIDTH) / 2
-    val shotY = game.ship.y - DETAIL_HEIGHT - SHOT_HEIGHT
+    val shotY = game.ship.y - SHOT_HEIGHT
 
     val shot = Shot(
         x = shotX,

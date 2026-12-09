@@ -10,10 +10,10 @@ const val GAME_HEIGHT = 500
 const val FPS = 70
 
 fun main() {
-    // vamos começat o jogo
+    // vamos começar o jogo
     onStart {
         // cria a janela com o tamanho e a cor de fundo definidos
-        val canvas = Canvas(GAME_WIDTH, GAME_HEIGHT, BLACK)
+        val canvas = Canvas(GAME_WIDTH, GAME_HEIGHT, 0x060317)
         var game = createGame()
         canvas.draw(game)
 

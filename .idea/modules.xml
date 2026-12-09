@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/Trabalho2-PG.iml" filepath="$PROJECT_DIR$/.idea/Trabalho2-PG.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/CanvaTutorial.main.iml" filepath="$PROJECT_DIR$/.idea/modules/CanvaTutorial.main.iml" />
     </modules>
   </component>
 </project>
