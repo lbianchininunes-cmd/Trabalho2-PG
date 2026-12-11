@@ -41,3 +41,15 @@ fun shotHitsShip(shot: Shot, ship: SpaceShip): Boolean {
 
     return true
 }
+
+
+// Verifica se um disparo atingiu um alien.
+fun shotHitsAlien(shot: Shot, alien: Alien): Boolean {
+
+    if (shot.x + SHOT_WIDTH <= alien.x) return false
+    if (shot.x >= alien.x + alien.width) return false
+    if (shot.y + SHOT_HEIGHT <= alien.y) return false
+    if (shot.y >= alien.y + alien.height) return false
+
+    return true
+}
