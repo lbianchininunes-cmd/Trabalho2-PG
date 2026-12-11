@@ -136,11 +136,13 @@ fun updateGame(game: Game, mouseX: Int): Game {
         frames = newFrames
     )
 
+    val gameWithAlienShot =
     if (newFrames % ALIEN_SHOT_INTERVAL == 0) {
-        return updatedGame.copy(
+        updatedGame.copy(
             alienShots = createAlienShot(updatedGame)
         )
+    } else {
+        updatedGame
     }
 
-    return updatedGame
-}
+return destroyHitAlien(gameWithAlienShot)
