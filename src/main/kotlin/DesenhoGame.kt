@@ -15,6 +15,7 @@ fun Canvas.drawAlien(alien: Alien) {
     drawImage("invaders|$pedacoImage", alien.x,alien.y, SIZE_WIDTH, SIZE_HEIGHT)
 }
 
+
 // desenha a imagem da nave
 fun Canvas.drawSpaceShip(ship: SpaceShip) {
     drawImage("spaceship", ship.x, ship.y, SHIP_WIDTH, SHIP_HEIGHT)
