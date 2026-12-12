@@ -11,6 +11,7 @@ data class Game(
     val frames: Int,
     val Points: Int,
     val ListaAliens: List<Alien>
+    val alienDirection: Int
 )
 
 // Cria o estado inicial do jogo
@@ -21,6 +22,7 @@ fun createGame(): Game {
         x = (area.width - SHIP_WIDTH) / 2,
         y = SHIP_Y
     )
+    val formation = createAliens()
 
     return Game(
         area = area,
@@ -31,7 +33,7 @@ fun createGame(): Game {
         win = false,
         frames = 0,
         Points = 0,
-        ListaAliens = buildList {add(Alien(56, 50,10,10,
-            TypeAlien.ALIEN_YELLOW,0))}
+        ListaAliens = formation.aliens,
+        alienDirection = formation.direction
     )
 }
