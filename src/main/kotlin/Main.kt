@@ -13,30 +13,30 @@ fun main() {
     // vamos começar o jogo
     onStart {
         // cria a janela com o tamanho e a cor de fundo definidos
-        val canvas = Canvas(GAME_WIDTH, GAME_HEIGHT, 0x060317)
+        val canvas = Canvas(GAME_WIDTH, GAME_HEIGHT, BLACK)
         var game = createGame()
         canvas.draw(game)
 
-        // atualiza o jogo a cada intervalo de tempo
+        // Atualiza o estado do jogo aproximadamente 70 vezes por segundo       
         canvas.onTimeProgress(1000 / FPS) {
-
-            // atualiza o estado do jogo enquanto não terminar
-            if (!game.over) {
+           if (!game.over && !game.win) {
                 game = updateGame(game, canvas.mouse.x)
             }
 
-            // apaga o desenho anterior e desenha o estado atualizado
             canvas.erase()
             canvas.draw(game)
         }
 
-        // quando o jogador clica no mouse, dispara um tiro
+        // O clique do rato dispara um projétil.
         canvas.onMouseDown {
             game = fireShip(game)
         }
-    }
 
-    // executado quando o jogo acaba
-    onFinish {
+        // A barra de espaços também dispara um projétil.
+        canvas.onKeyPressed { key ->
+            if (key.text == " ") {
+                game = fireShip(game)
+            }
+        }
     }
 }
