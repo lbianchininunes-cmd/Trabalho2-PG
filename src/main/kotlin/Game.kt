@@ -1,6 +1,6 @@
 package game
 
-// Estado completo do jogo
+// Guarda toda a informação necessária para representar o estado do jogo.
 data class Game(
     val area: Area,
     val alienShots: List<Shot>,
@@ -10,14 +10,13 @@ data class Game(
     val win: Boolean,
     val frames: Int,
     val Points: Int,
-    val ListaAliens: List<Alien>
+    val ListaAliens: List<Alien>,
     val alienDirection: Int
 )
 
-// Cria o estado inicial do jogo
+// Cria o estado inicial do jogo.
 fun createGame(): Game {
     val area = Area()
-
     val ship = SpaceShip(
         x = (area.width - SHIP_WIDTH) / 2,
         y = SHIP_Y
